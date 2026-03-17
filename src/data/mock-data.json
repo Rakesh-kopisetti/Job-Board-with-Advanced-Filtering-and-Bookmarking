@@ -1,0 +1,418 @@
+{
+  "jobs": [
+    {
+      "id": 1,
+      "title": "Senior Frontend Developer",
+      "companyId": 1,
+      "location": "New York, NY",
+      "jobType": "Remote",
+      "salary": 150000,
+      "experienceLevel": "Senior",
+      "skills": ["React", "TypeScript", "GraphQL"],
+      "postedDate": "2026-03-01T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "title": "Full Stack Engineer",
+      "companyId": 2,
+      "location": "Austin, TX",
+      "jobType": "Hybrid",
+      "salary": 135000,
+      "experienceLevel": "Senior",
+      "skills": ["React", "Node.js", "PostgreSQL"],
+      "postedDate": "2026-02-26T09:30:00Z"
+    },
+    {
+      "id": 3,
+      "title": "Junior React Developer",
+      "companyId": 3,
+      "location": "Chicago, IL",
+      "jobType": "Onsite",
+      "salary": 85000,
+      "experienceLevel": "Junior",
+      "skills": ["React", "JavaScript", "CSS"],
+      "postedDate": "2026-03-05T14:15:00Z"
+    },
+    {
+      "id": 4,
+      "title": "TypeScript UI Engineer",
+      "companyId": 4,
+      "location": "Seattle, WA",
+      "jobType": "Remote",
+      "salary": 128000,
+      "experienceLevel": "Junior",
+      "skills": ["TypeScript", "React", "Testing Library"],
+      "postedDate": "2026-02-28T08:00:00Z"
+    },
+    {
+      "id": 5,
+      "title": "Frontend Platform Developer",
+      "companyId": 5,
+      "location": "Boston, MA",
+      "jobType": "Hybrid",
+      "salary": 142000,
+      "experienceLevel": "Senior",
+      "skills": ["React", "TypeScript", "Webpack"],
+      "postedDate": "2026-02-24T11:40:00Z"
+    },
+    {
+      "id": 6,
+      "title": "Intern Frontend Developer",
+      "companyId": 6,
+      "location": "San Diego, CA",
+      "jobType": "Onsite",
+      "salary": 45000,
+      "experienceLevel": "Internship",
+      "skills": ["HTML", "CSS", "JavaScript"],
+      "postedDate": "2026-03-08T13:00:00Z"
+    },
+    {
+      "id": 7,
+      "title": "GraphQL Frontend Specialist",
+      "companyId": 7,
+      "location": "Denver, CO",
+      "jobType": "Remote",
+      "salary": 138000,
+      "experienceLevel": "Senior",
+      "skills": ["React", "TypeScript", "GraphQL"],
+      "postedDate": "2026-02-21T07:15:00Z"
+    },
+    {
+      "id": 8,
+      "title": "Mobile Web Developer",
+      "companyId": 8,
+      "location": "Miami, FL",
+      "jobType": "Hybrid",
+      "salary": 99000,
+      "experienceLevel": "Junior",
+      "skills": ["React", "TypeScript", "PWA"],
+      "postedDate": "2026-03-04T16:10:00Z"
+    },
+    {
+      "id": 9,
+      "title": "React Performance Engineer",
+      "companyId": 9,
+      "location": "Portland, OR",
+      "jobType": "Remote",
+      "salary": 160000,
+      "experienceLevel": "Senior",
+      "skills": ["React", "TypeScript", "Performance"],
+      "postedDate": "2026-02-20T12:00:00Z"
+    },
+    {
+      "id": 10,
+      "title": "Design Systems Developer",
+      "companyId": 10,
+      "location": "Los Angeles, CA",
+      "jobType": "Onsite",
+      "salary": 118000,
+      "experienceLevel": "Senior",
+      "skills": ["React", "Storybook", "TypeScript"],
+      "postedDate": "2026-03-02T10:45:00Z"
+    },
+    {
+      "id": 11,
+      "title": "Frontend Developer",
+      "companyId": 1,
+      "location": "New York, NY",
+      "jobType": "Hybrid",
+      "salary": 112000,
+      "experienceLevel": "Junior",
+      "skills": ["React", "TypeScript", "Redux"],
+      "postedDate": "2026-02-18T15:20:00Z"
+    },
+    {
+      "id": 12,
+      "title": "Senior UI Developer",
+      "companyId": 2,
+      "location": "Austin, TX",
+      "jobType": "Remote",
+      "salary": 145000,
+      "experienceLevel": "Senior",
+      "skills": ["React", "TypeScript", "Accessibility"],
+      "postedDate": "2026-03-09T09:05:00Z"
+    },
+    {
+      "id": 13,
+      "title": "Frontend Developer - Data Viz",
+      "companyId": 3,
+      "location": "Chicago, IL",
+      "jobType": "Onsite",
+      "salary": 125000,
+      "experienceLevel": "Senior",
+      "skills": ["React", "D3", "TypeScript"],
+      "postedDate": "2026-03-03T14:32:00Z"
+    },
+    {
+      "id": 14,
+      "title": "React Developer Advocate",
+      "companyId": 4,
+      "location": "Seattle, WA",
+      "jobType": "Remote",
+      "salary": 132000,
+      "experienceLevel": "Senior",
+      "skills": ["React", "TypeScript", "Content"],
+      "postedDate": "2026-03-07T12:10:00Z"
+    },
+    {
+      "id": 15,
+      "title": "Junior UI Developer",
+      "companyId": 5,
+      "location": "Boston, MA",
+      "jobType": "Hybrid",
+      "salary": 78000,
+      "experienceLevel": "Junior",
+      "skills": ["JavaScript", "CSS", "HTML"],
+      "postedDate": "2026-02-19T17:00:00Z"
+    },
+    {
+      "id": 16,
+      "title": "Frontend Security Developer",
+      "companyId": 6,
+      "location": "San Diego, CA",
+      "jobType": "Remote",
+      "salary": 148000,
+      "experienceLevel": "Senior",
+      "skills": ["React", "TypeScript", "Security"],
+      "postedDate": "2026-03-10T08:40:00Z"
+    },
+    {
+      "id": 17,
+      "title": "Hybrid Product Developer",
+      "companyId": 7,
+      "location": "Denver, CO",
+      "jobType": "Hybrid",
+      "salary": 121000,
+      "experienceLevel": "Junior",
+      "skills": ["React", "TypeScript", "Node.js"],
+      "postedDate": "2026-02-27T11:55:00Z"
+    },
+    {
+      "id": 18,
+      "title": "Onsite React Developer",
+      "companyId": 8,
+      "location": "Miami, FL",
+      "jobType": "Onsite",
+      "salary": 108000,
+      "experienceLevel": "Junior",
+      "skills": ["React", "TypeScript", "REST"],
+      "postedDate": "2026-03-06T13:22:00Z"
+    },
+    {
+      "id": 19,
+      "title": "Frontend Developer (Remote)",
+      "companyId": 9,
+      "location": "Portland, OR",
+      "jobType": "Remote",
+      "salary": 119000,
+      "experienceLevel": "Junior",
+      "skills": ["React", "TypeScript", "Vite"],
+      "postedDate": "2026-02-22T09:18:00Z"
+    },
+    {
+      "id": 20,
+      "title": "Principal Frontend Developer",
+      "companyId": 10,
+      "location": "Los Angeles, CA",
+      "jobType": "Remote",
+      "salary": 175000,
+      "experienceLevel": "Senior",
+      "skills": ["React", "TypeScript", "Architecture"],
+      "postedDate": "2026-03-11T10:25:00Z"
+    },
+    {
+      "id": 21,
+      "title": "Frontend Engineer",
+      "companyId": 1,
+      "location": "New York, NY",
+      "jobType": "Hybrid",
+      "salary": 115000,
+      "experienceLevel": "Junior",
+      "skills": ["React", "TypeScript", "Jest"],
+      "postedDate": "2026-02-23T08:33:00Z"
+    },
+    {
+      "id": 22,
+      "title": "Staff React Developer",
+      "companyId": 2,
+      "location": "Austin, TX",
+      "jobType": "Remote",
+      "salary": 168000,
+      "experienceLevel": "Senior",
+      "skills": ["React", "TypeScript", "Leadership"],
+      "postedDate": "2026-03-12T15:45:00Z"
+    },
+    {
+      "id": 23,
+      "title": "Junior Web Developer",
+      "companyId": 3,
+      "location": "Chicago, IL",
+      "jobType": "Onsite",
+      "salary": 72000,
+      "experienceLevel": "Junior",
+      "skills": ["JavaScript", "HTML", "CSS"],
+      "postedDate": "2026-02-17T06:50:00Z"
+    },
+    {
+      "id": 24,
+      "title": "Frontend Developer - Commerce",
+      "companyId": 4,
+      "location": "Seattle, WA",
+      "jobType": "Hybrid",
+      "salary": 127000,
+      "experienceLevel": "Senior",
+      "skills": ["React", "TypeScript", "Redux"],
+      "postedDate": "2026-03-13T10:05:00Z"
+    },
+    {
+      "id": 25,
+      "title": "Lead Frontend Engineer",
+      "companyId": 5,
+      "location": "Boston, MA",
+      "jobType": "Remote",
+      "salary": 162000,
+      "experienceLevel": "Senior",
+      "skills": ["React", "TypeScript", "Micro Frontends"],
+      "postedDate": "2026-03-14T09:10:00Z"
+    },
+    {
+      "id": 26,
+      "title": "Junior React UI Developer",
+      "companyId": 6,
+      "location": "San Diego, CA",
+      "jobType": "Hybrid",
+      "salary": 88000,
+      "experienceLevel": "Junior",
+      "skills": ["React", "JavaScript", "CSS"],
+      "postedDate": "2026-03-14T15:50:00Z"
+    },
+    {
+      "id": 27,
+      "title": "Frontend QA Automation Engineer",
+      "companyId": 7,
+      "location": "Denver, CO",
+      "jobType": "Onsite",
+      "salary": 110000,
+      "experienceLevel": "Senior",
+      "skills": ["TypeScript", "Playwright", "Testing Library"],
+      "postedDate": "2026-03-15T08:05:00Z"
+    },
+    {
+      "id": 28,
+      "title": "React Native Web Developer",
+      "companyId": 8,
+      "location": "Miami, FL",
+      "jobType": "Remote",
+      "salary": 126000,
+      "experienceLevel": "Junior",
+      "skills": ["React", "TypeScript", "React Native"],
+      "postedDate": "2026-03-15T12:40:00Z"
+    },
+    {
+      "id": 29,
+      "title": "Frontend Accessibility Engineer",
+      "companyId": 9,
+      "location": "Portland, OR",
+      "jobType": "Remote",
+      "salary": 134000,
+      "experienceLevel": "Senior",
+      "skills": ["React", "Accessibility", "TypeScript"],
+      "postedDate": "2026-03-16T07:25:00Z"
+    },
+    {
+      "id": 30,
+      "title": "Product Frontend Developer",
+      "companyId": 10,
+      "location": "Los Angeles, CA",
+      "jobType": "Hybrid",
+      "salary": 122000,
+      "experienceLevel": "Junior",
+      "skills": ["React", "TypeScript", "REST"],
+      "postedDate": "2026-03-16T11:30:00Z"
+    },
+    {
+      "id": 31,
+      "title": "Intern JavaScript Developer",
+      "companyId": 1,
+      "location": "New York, NY",
+      "jobType": "Onsite",
+      "salary": 52000,
+      "experienceLevel": "Internship",
+      "skills": ["JavaScript", "HTML", "CSS"],
+      "postedDate": "2026-03-16T16:12:00Z"
+    },
+    {
+      "id": 32,
+      "title": "Senior Frontend Architect",
+      "companyId": 2,
+      "location": "Austin, TX",
+      "jobType": "Remote",
+      "salary": 182000,
+      "experienceLevel": "Senior",
+      "skills": ["React", "TypeScript", "Architecture"],
+      "postedDate": "2026-03-17T09:00:00Z"
+    }
+  ],
+  "companies": [
+    {
+      "id": 1,
+      "name": "Tech Solutions Inc.",
+      "size": "1000+",
+      "description": "A leading provider of innovative tech solutions."
+    },
+    {
+      "id": 2,
+      "name": "CloudScale Labs",
+      "size": "500-1000",
+      "description": "Cloud-native systems and enterprise software."
+    },
+    {
+      "id": 3,
+      "name": "Urban Pixel Co.",
+      "size": "100-500",
+      "description": "Digital product studio focused on UX-driven apps."
+    },
+    {
+      "id": 4,
+      "name": "Northstar Systems",
+      "size": "500-1000",
+      "description": "Platform engineering and B2B SaaS innovation."
+    },
+    {
+      "id": 5,
+      "name": "Beacon Commerce",
+      "size": "1000+",
+      "description": "Global commerce technology and retail platforms."
+    },
+    {
+      "id": 6,
+      "name": "Harbor Digital",
+      "size": "50-100",
+      "description": "Security-first web products for regulated industries."
+    },
+    {
+      "id": 7,
+      "name": "Summit Data Works",
+      "size": "100-500",
+      "description": "Data and analytics software for modern teams."
+    },
+    {
+      "id": 8,
+      "name": "Tropic Apps",
+      "size": "50-100",
+      "description": "Consumer apps and mobile-first user experiences."
+    },
+    {
+      "id": 9,
+      "name": "Velocity Stack",
+      "size": "100-500",
+      "description": "Performance and observability tooling for the web."
+    },
+    {
+      "id": 10,
+      "name": "Pacific Product Group",
+      "size": "1000+",
+      "description": "Large-scale product organization across multiple verticals."
+    }
+  ]
+}
